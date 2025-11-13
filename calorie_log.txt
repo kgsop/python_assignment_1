@@ -1,0 +1,13 @@
+=========== Daily Calorie Tracker ===========
+Session Date & Time: 2025-11-13 21:50:46.255918
+
+Meal Name	Calories
+---------------------------------
+breakfast      	500.00
+lunch          	500.00
+snacks         	500.00
+---------------------------------
+Total:		1500.00
+Average:	500.00
+Limit:		500.00
+Status:		Within Limit 
